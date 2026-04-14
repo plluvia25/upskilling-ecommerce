@@ -9,7 +9,7 @@ const mockProducts: ProductDTO[] = [
     price: 27500,
     stock: 5,
     imageUrl: "https://example.com/img/laptop.jpg",
-    isActive: true
+    isActive: false
   },
   {
     id: "p002",
