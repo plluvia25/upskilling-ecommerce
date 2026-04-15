@@ -9,7 +9,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <AppBar position="static">
                 <Toolbar>
                     <Typography variant="h6">
-                        Upskilling
+                        Upskilling Ecommerce
                     </Typography>
                 </Toolbar>
             </AppBar>
