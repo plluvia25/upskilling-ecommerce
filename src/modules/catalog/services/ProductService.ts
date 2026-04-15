@@ -1,5 +1,5 @@
 import { mapProductDTOToDomain } from "../domain/ProductMapper"
-import { Product } from "../domain/Products"
+import { Product } from "../domain/Product"
 import { getAllProducts, getProductById as repositoryGetProductById } from "./ProductRepository"
 
 export async function getProducts(): Promise<Product[]>{

@@ -1,5 +1,5 @@
 import { ProductDTO } from "./ProductDTO";
-import { Product } from "./Products";
+import { Product } from "./Product";
 
 export function mapProductDTOToDomain(dto: ProductDTO): Product {
     return {

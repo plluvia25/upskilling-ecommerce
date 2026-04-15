@@ -2,14 +2,15 @@ import { ProductDTO } from "../domain/ProductDTO";
 
 const mockProducts: ProductDTO[] = [
 
+ 
   {
     id: "p001",
     name: "Laptop Gamer",
     description: "Laptop con GPU dedicada",
     price: 27500,
     stock: 5,
-    imageUrl: "https://example.com/img/laptop.jpg",
-    isActive: false
+    imageUrl: "https://picsum.photos/id/33/400/300",
+    isActive: true
   },
   {
     id: "p002",
@@ -17,7 +18,7 @@ const mockProducts: ProductDTO[] = [
     description: "Mouse Bluetooth ergonómico",
     price: 599,
     stock: 25,
-    imageUrl: "https://example.com/img/mouse.jpg",
+    imageUrl: "https://picsum.photos/id/1080/400/300",
     isActive: true
   },
   {
@@ -26,7 +27,7 @@ const mockProducts: ProductDTO[] = [
     description: "Teclado RGB switches azules",
     price: 1899,
     stock: 10,
-    imageUrl: "https://example.com/img/keyboard.jpg",
+    imageUrl: "https://picsum.photos/id/180/400/300",
     isActive: true
   },
   {
@@ -35,7 +36,7 @@ const mockProducts: ProductDTO[] = [
     description: "Monitor Full HD 144Hz",
     price: 6200,
     stock: 8,
-    imageUrl: "https://example.com/img/monitor.jpg",
+    imageUrl: "https://picsum.photos/id/3/400/300",
     isActive: true
   },
   {
@@ -44,7 +45,7 @@ const mockProducts: ProductDTO[] = [
     description: "Audífonos con micrófono",
     price: 1450,
     stock: 0,
-    imageUrl: "https://example.com/img/headset.jpg",
+    imageUrl: "https://picsum.photos/id/1062/400/300",
     isActive: false
   },
   {
@@ -53,7 +54,7 @@ const mockProducts: ProductDTO[] = [
     description: "Webcam 1080p para videollamadas",
     price: 899,
     stock: 12,
-    imageUrl: "https://example.com/img/webcam.jpg",
+    imageUrl: "https://picsum.photos/id/250/400/300",
     isActive: true
   },
   {
@@ -62,7 +63,7 @@ const mockProducts: ProductDTO[] = [
     description: "Almacenamiento estado sólido",
     price: 2100,
     stock: 7,
-    imageUrl: "https://example.com/img/ssd.jpg",
+    imageUrl: "https://picsum.photos/id/1/400/300",
     isActive: true
   },
   {
@@ -71,7 +72,7 @@ const mockProducts: ProductDTO[] = [
     description: "RAM DDR4 3200MHz",
     price: 1600,
     stock: 15,
-    imageUrl: "https://example.com/img/ram.jpg",
+    imageUrl: "https://picsum.photos/id/1060/400/300",
     isActive: true
   },
   {
@@ -80,7 +81,7 @@ const mockProducts: ProductDTO[] = [
     description: "Router doble banda",
     price: 1300,
     stock: 4,
-    imageUrl: "https://example.com/img/router.jpg",
+    imageUrl: "https://picsum.photos/id/1010/400/300",
     isActive: true
   },
   {
@@ -89,9 +90,10 @@ const mockProducts: ProductDTO[] = [
     description: "Cooling pad para laptop",
     price: 700,
     stock: 9,
-    imageUrl: "https://example.com/img/cooling.jpg",
+    imageUrl: "https://picsum.photos/id/1015/400/300",
     isActive: true
   }
+
 ];
 
 export async function getAllProducts(): Promise<ProductDTO[]> {
